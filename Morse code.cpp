@@ -60,6 +60,7 @@ int main() {
             else if (letter == 'Y') code = "-.--";
             else if (letter == 'Z') code = "--..";
 
+//Display letter with its Morse code
             cout << letter << ": " << code << endl;
 
             if (fullMorse != "") {
