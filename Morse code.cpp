@@ -15,13 +15,14 @@ int main() {
     string message;
     string fullMorse = "";
 
+//Add alphabet Morse codes
     cout << "Enter message (UPPERCASE A-Z only): ";
-    getline(cin, message);
+    getline(cin, message);  //Allow the user to typle a message
 
     cout << "\n--- Individual Letters ---" << endl;
 
     for (int i = 0; i < message.length(); i++) {
-        char letter = message[i];
+        char letter = message[i];  
 
         if (letter >= 'A' && letter <= 'Z') {
             string code = "";
