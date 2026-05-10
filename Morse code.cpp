@@ -29,8 +29,9 @@ int main() {
     for (int i = 0; i < message.length(); i++) {
         char letter = message[i]; //Convert to uppercase
 
+
         if (letter >= 'A' && letter <= 'Z') {
-            string code = "";
+            string code = ""; //Morse code using if else statement
 
             if (letter == 'A') code = ".-";
             else if (letter == 'B') code = "-...";
