@@ -4,8 +4,7 @@
 using namespace std;
 
 int main() {
-
-    // Initial  Morse code translator setup
+    // Morse code for letters A-Z
     string morseCode[] = {
         ".-", "-...", "-.-.", "-..", ".", "..-.", "--.", "....", "..", ".---",
         "-.-", ".-..", "--", "-.", "---", ".--.", "--.-", ".-.", "...", "-",
@@ -15,15 +14,15 @@ int main() {
     string message;
     string fullMorse = "";
 
+
 // Input user message
     cout << "Enter message (UPPERCASE A-Z only): ";
-    getline(cin, message);  //Allow the user to type a message
+    getline(cin, message);
 
     cout << "\n--- Individual Letters ---" << endl;
 
-    for (int i = 0; i < message. length ();i++) { 
+    for (int i = 0; i < message.length(); i++) {
         char letter = message[i];
-}  
 
         if (letter >= 'A' && letter <= 'Z') {
             string code = "";
