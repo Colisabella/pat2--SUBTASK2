@@ -1,4 +1,6 @@
 // KGOMOTSO SEKOATI
+//Translates English messages into Morse code
+
 #include <iostream>
 #include <string>
 using namespace std;
