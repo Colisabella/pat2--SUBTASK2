@@ -15,7 +15,7 @@ int main() {
         "..-", "...-", ".--", "-..-", "-.--", "--.."
     };
 
-    string message;
+    string message; //Stores user input
     string fullMorse = "";
 
 
