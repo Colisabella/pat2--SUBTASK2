@@ -23,7 +23,7 @@ int main() {
     cout << "Enter message (UPPERCASE A-Z only): ";
     getline(cin, message);
 
-    cout << "\n--- Individual Letters ---" << endl;
+    cout << "\n--- Individual Letters ---" << endl; // Display individual letters
 
 //Sends message characters
     for (int i = 0; i < message.length(); i++) {
