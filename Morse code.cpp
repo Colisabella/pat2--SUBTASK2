@@ -21,7 +21,7 @@ int main() {
 
     cout << "\n--- Individual Letters ---" << endl;
 
-    for (int i = 0; i < message.length(); i++) {
+    for (int i = 0; i < message. length ();i++) { 
         char letter = message[i];  
 
         if (letter >= 'A' && letter <= 'Z') {
