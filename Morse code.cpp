@@ -21,6 +21,7 @@ int main() {
 
     cout << "\n--- Individual Letters ---" << endl;
 
+//Sends message characters
     for (int i = 0; i < message.length(); i++) {
         char letter = message[i];
 
