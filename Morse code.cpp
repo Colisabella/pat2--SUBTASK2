@@ -15,9 +15,9 @@ int main() {
     string message;
     string fullMorse = "";
 
-//Add alphabet Morse codes
+// Input user message
     cout << "Enter message (UPPERCASE A-Z only): ";
-    getline(cin, message);  //Allow the user to typle a message
+    getline(cin, message);  //Allow the user to type a message
 
     cout << "\n--- Individual Letters ---" << endl;
 
