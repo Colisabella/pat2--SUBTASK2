@@ -1,8 +1,10 @@
 // KGOMOTSO SEKOATI
 //Translates English messages into Morse code
 // 11-05-2026
+
 #include <iostream>
 #include <string>
+
 using namespace std;
 
 int main() {
@@ -25,7 +27,7 @@ int main() {
 
 //Sends message characters
     for (int i = 0; i < message.length(); i++) {
-        char letter = message[i];
+        char letter = message[i]; //Convert to uppercase
 
         if (letter >= 'A' && letter <= 'Z') {
             string code = "";
